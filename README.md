@@ -1,11 +1,11 @@
-# Sistema de Gestión de Automóviles
+# Administ1ación Cuentas de Banco JSON
 
 Proyecto desarrollado con Node.js, Express y MySQL.
 Servidor que administra información de
 las cuentas RUT y AHORRO de clientes. Para eso se
 implementa un archivo de texto con formato JSON
 
-![Home](./web/public/img/pantallazo01.jpg)
+![Home](public/img/pantallazo01.jpg)
 
 ## Tecnologías utilizadas
 
