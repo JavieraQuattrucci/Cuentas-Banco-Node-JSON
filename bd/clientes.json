@@ -1,0 +1,112 @@
+{
+  "clientes": [
+    {
+      "id": 1,
+      "nombre": "Ana García",
+      "rut": "12.345.678-9",
+      "cuentaRUT": {
+        "numero": "RUT-00001",
+        "saldo": 150000
+      },
+      "cuentasAhorro": [
+        {
+          "id": 1,
+          "numero": "AHR-00001",
+          "saldo": 500000
+        },
+        {
+          "id": 2,
+          "numero": "AHR-00002",
+          "saldo": 1200000
+        },
+        {
+          "id": 3,
+          "numero": "AHR-00007",
+          "saldo": 10000
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Carlos López",
+      "rut": "15.678.901-2",
+      "cuentaRUT": {
+        "numero": "RUT-00002",
+        "saldo": 80000
+      },
+      "cuentasAhorro": [
+        {
+          "id": 1,
+          "numero": "AHR-00003",
+          "saldo": 300000
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "María Rodríguez",
+      "rut": "19.234.567-8",
+      "cuentaRUT": {
+        "numero": "RUT-00003",
+        "saldo": 220000
+      },
+      "cuentasAhorro": [
+        {
+          "id": 1,
+          "numero": "AHR-00004",
+          "saldo": 750000
+        },
+        {
+          "id": 2,
+          "numero": "AHR-00005",
+          "saldo": 420000
+        },
+        {
+          "id": 3,
+          "numero": "AHR-00006",
+          "saldo": 90000
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "nombre": "Javiera Quattrucci",
+      "rut": "14738596-7",
+      "cuentaRUT": {
+        "numero": "RUT-00005",
+        "saldo": 70000
+      },
+      "cuentasAhorro": [
+        {
+          "id": 1,
+          "numero": "AHR-00009",
+          "saldo": 30000
+        },
+        {
+          "id": 2,
+          "numero": "AHR-00010",
+          "saldo": 59999
+        },
+        {
+          "id": 3,
+          "numero": "AHR-00011",
+          "saldo": 900
+        },
+        {
+          "id": 4,
+          "numero": "AHR-00012",
+          "saldo": 200000
+        },
+        {
+          "id": 5,
+          "numero": "AHR-00013",
+          "saldo": 30000
+        }
+      ]
+    }
+  ],
+  "contadores": {
+    "clienteId": 5,
+    "ahorroId": 13
+  }
+}
